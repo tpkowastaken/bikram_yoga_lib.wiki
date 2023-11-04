@@ -14,4 +14,5 @@
 
 7. publish release👍
 
-# Neúspěch splnit tyto instrukce bude znamenat chybu při nahrávání na pub.dev v [github actions](https://github.com/tpkowastaken/bikram_yoga_lib/actions/workflows/pub-publish.yml)
+# Neúspěch splnit tyto instrukce bude znamenat chybu při nahrávání na pub.dev
+- chybovou hlášku můžete najít na [github actions](https://github.com/tpkowastaken/bikram_yoga_lib/actions/workflows/pub-publish.yml)
